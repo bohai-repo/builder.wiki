@@ -42,20 +42,6 @@ ADD main.py /
 CMD ["python3", "main.py"]
 ```
 
-Okay, let's introduce it in the compilation script build.sh
-
-## Add build.sh
-
-file path: builder/build.sh
-
-```
-function flask-demo() {
-    cd ./flask-demo
-    docker build . -t ${build_report}/${alias_app}:${build_version}
-}
-```
-
-
 Add this application in workflow to trigger automatic build when submitting code information that includes flask-demo 
 
 file path: builder/.github/workflows/builder.yml
